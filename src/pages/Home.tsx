@@ -125,12 +125,10 @@ const Home: React.FC = () => {
                 to="/services"
                 className="group bg-secondary dark:bg-dark p-7 rounded-2xl border border-slate-100 dark:border-slate-800 hover:border-primary/30 hover:shadow-lg hover:shadow-primary/10 dark:hover:shadow-none transition-all duration-300 flex flex-col"
               >
-                <div className="w-14 h-14 rounded-xl bg-white p-1.5 border border-slate-100 dark:border-slate-700 shadow-sm flex items-center justify-center mb-5 overflow-hidden group-hover:scale-110 transition-transform">
-                  <img
-                    src={service.imageUrl}
-                    alt={`${service.title} floral emblem`}
-                    className="w-full h-full object-contain"
-                  />
+                <div
+                  className={`w-14 h-14 rounded-xl flex items-center justify-center mb-5 group-hover:scale-110 transition-transform ${service.iconWrapperClass}`}
+                >
+                  <span className="material-symbols-outlined text-3xl">{service.icon}</span>
                 </div>
                 <h4 className="text-xl font-bold text-slate-900 dark:text-white mb-1">
                   {service.title}
