@@ -64,23 +64,25 @@ const Services: React.FC = () => {
                 )}
 
                 <div className="relative z-10 flex flex-col flex-1">
-                  <div className="mb-6">
-                    <div className="flex justify-between items-start gap-3 mb-2">
-                      <div>
-                        <div className="flex items-center gap-2.5">
-                          <span className="size-6 rounded-md bg-white p-0.5 border border-slate-200/80 dark:border-slate-600 shadow-sm flex items-center justify-center shrink-0 overflow-hidden">
-                            <img
-                              src={pkg.backgroundImageUrl}
-                              alt=""
-                              aria-hidden="true"
-                              className="w-full h-full object-contain"
-                            />
-                          </span>
+                  <div className="mb-4">
+                    <div className="flex justify-between items-start gap-3">
+                      <div className="flex items-start gap-3">
+                        <span className="size-8 rounded-md bg-white p-0.5 border border-slate-200/80 dark:border-slate-600 shadow-sm flex items-center justify-center shrink-0 overflow-hidden mt-0.5">
+                          <img
+                            src={pkg.backgroundImageUrl}
+                            alt=""
+                            aria-hidden="true"
+                            className="w-full h-full object-contain"
+                          />
+                        </span>
+                        <div>
                           <h3 className="text-2xl font-serif font-bold text-slate-900 dark:text-white leading-tight">
                             {pkg.name}
                           </h3>
+                          <p className="text-sm font-medium text-primary leading-snug mt-0.5">
+                            {pkg.subtitle}
+                          </p>
                         </div>
-                        <p className="text-sm font-medium text-primary mt-0.5">{pkg.subtitle}</p>
                       </div>
                       {pkg.badge && (
                         <span
@@ -90,8 +92,8 @@ const Services: React.FC = () => {
                         </span>
                       )}
                     </div>
-                    <div className="flex items-baseline gap-1.5 mt-4">
-                      <span className="text-4xl font-black text-slate-900 dark:text-white">
+                    <div className="flex items-baseline gap-1.5 mt-3">
+                      <span className="text-4xl font-black text-slate-900 dark:text-white leading-none">
                         {pkg.price}
                       </span>
                       <span className="text-slate-500 dark:text-slate-400 font-medium">
@@ -99,18 +101,18 @@ const Services: React.FC = () => {
                       </span>
                     </div>
                     <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">{pkg.note}</p>
-                    <p className="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">
+                    <p className="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
                       {pkg.description}
                     </p>
                   </div>
-                  <div className="h-px bg-slate-200/80 dark:bg-slate-700 w-full mb-6" />
-                  <ul className="flex-1 space-y-3.5 mb-8">
+                  <div className="h-px bg-slate-200/80 dark:bg-slate-700 w-full mb-4" />
+                  <ul className="flex-1 space-y-2.5 mb-6">
                     {pkg.features.map((item) => (
                       <li
                         key={item}
-                        className="flex items-start gap-3 text-sm text-slate-800 dark:text-slate-200"
+                        className="flex items-start gap-2.5 text-sm text-slate-800 dark:text-slate-200"
                       >
-                        <span className="material-symbols-outlined text-primary text-xl">
+                        <span className="material-symbols-outlined text-primary text-lg leading-5">
                           check
                         </span>
                         <span>{item}</span>
