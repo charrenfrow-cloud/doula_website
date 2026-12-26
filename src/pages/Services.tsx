@@ -65,9 +65,9 @@ const Services: React.FC = () => {
 
                 <div className="relative z-10 flex flex-col flex-1">
                   <div className="mb-4">
-                    <div className="flex justify-between items-start gap-3">
-                      <div className="flex items-start gap-3">
-                        <span className="size-8 rounded-md bg-white p-0.5 border border-slate-200/80 dark:border-slate-600 shadow-sm flex items-center justify-center shrink-0 overflow-hidden mt-0.5">
+                    <div className="flex flex-col-reverse lg:flex-row lg:justify-between lg:items-start gap-2 lg:gap-3">
+                      <div className="flex items-center gap-3.5">
+                        <span className="size-[52px] rounded-xl bg-white p-1 border border-slate-200/80 dark:border-slate-600 shadow-sm flex items-center justify-center shrink-0 overflow-hidden">
                           <img
                             src={pkg.backgroundImageUrl}
                             alt=""
@@ -86,7 +86,7 @@ const Services: React.FC = () => {
                       </div>
                       {pkg.badge && (
                         <span
-                          className={`${pkg.badgeClass} text-xs font-bold px-3 py-1 rounded-full shrink-0`}
+                          className={`${pkg.badgeClass} text-xs font-bold px-3 py-1 rounded-full shrink-0 self-end lg:self-auto`}
                         >
                           {pkg.badge}
                         </span>
